@@ -1,3 +1,69 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# GFPGAN Face Restoration: The Face Fixer Inside SECourses Upscaler Pro
+
+**TencentARC's GFPGAN repairs blurry and damaged faces in photos and video frames. The SECourses Upscaler Pro installer uses this copy, and v1.4 is its default face model.**
+
+<a href="https://www.patreon.com/posts/150202809"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses Upscaler Pro: SeedVR2 &amp; FlashVSR+ Video and Image Upscaler"></a>
+<a href="https://furkangozukara.com/apps/secourses-upscaler-pro-seedvr2-flashvsr-video-and-image-upscaler/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[SECourses Upscaler Pro: SeedVR2 & FlashVSR+ Video and Image Upscaler](https://www.patreon.com/posts/150202809)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [TencentARC/GFPGAN](https://github.com/TencentARC/GFPGAN)
+
+GFPGAN by TencentARC restores faces in old, small or AI-generated pictures. It rebuilds eyes, skin and hair while it keeps the person recognizable.
+
+The SECourses Upscaler Pro app installs the gfpgan library from this repository and downloads the weights. There it is one face restoration choice beside CodeFormer, for single images, videos and batch folders.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><img src="https://img.youtube.com/vi/B9vpgY5p-3o/maxresdefault.jpg" width="100%" alt="The Complete AI Video Upscaling Guide: 9 Engines, DLSS 5, Chains and Whole Movies in 65 Minutes"></a><br><a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><b>The Complete AI Video Upscaling Guide: 9 Engines, DLSS 5, Chains and Whole Movies in 65 Minutes</b></a><br><a href="https://furkangozukara.com/videos/turn-small-blurry-videos-into-sharp-4k-on-your-own-gpu-relayvsr-is/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=27kdYJlOONA"><img src="https://img.youtube.com/vi/27kdYJlOONA/maxresdefault.jpg" width="100%" alt="SeedVR2 7B Sharp: The Most Faithful AI Video Upscaler for Faces, Fur and Text in 4K"></a><br><a href="https://www.youtube.com/watch?v=27kdYJlOONA"><b>SeedVR2 7B Sharp: The Most Faithful AI Video Upscaler for Faces, Fur and Text in 4K</b></a><br><a href="https://furkangozukara.com/videos/turn-blurry-low-res-video-into-sharp-4k-ai-video-upscaler-on-your-pc/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [SECourses Upscaler Pro: SeedVR2 & FlashVSR+ Video and Image Upscaler](https://furkangozukara.com/apps/secourses-upscaler-pro-seedvr2-flashvsr-video-and-image-upscaler/): SECourses Upscaler Pro turns low-resolution videos and images into sharp 1080p, 2K and 4K results with nine AI engines in one standalone app.
+- [Best Local AI Image Upscaler: SeedVR2, SUPIR, Upscayl Tested](https://furkangozukara.com/guides/best-ai-image-upscaler-local/): Two photos and two screenshots on one RTX 5090: SeedVR2 kept photos closest, UltraSharpV2 every letter, Upscayl is the easy app. Free steps, times, VRAM.
+- [AI Video & Image Upscaling Tutorials: SeedVR2, FlashVSR+, RelayVSR, SUPIR](https://furkangozukara.com/playlists/video-and-image-upscalers/): Upscale blurry, low-resolution videos and photos to sharp 4K with local AI upscalers on your own GPU.
+- [Image and Video Upscaling and Restoration](https://furkangozukara.com/topics/upscaling/): SECourses Upscaler Pro (SeedVR2, FlashVSR+), SUPIR, AuraSR, CodeFormer, ResShift and video frame interpolation, with installers, comparisons and tutorials.
+
+## 🧩 Related SECourses apps and posts
+
+- **[VisoMaster Fusion 1-Click Installer: 0-Shot Face Swap & Deep Fake App](https://www.patreon.com/posts/121570322)**: VisoMaster Fusion is a state of the art face swap studio for images, video, webcam and VR180 footage, now with DeepFaceLab DFM model support and TensorRT. ([guide](https://furkangozukara.com/apps/visomaster-fusion-1-click-installer-0-shot-face-swap-deep-fake-app/))
+- **[SECourses Upscaler Pro Tutorial: FlashVSR+ & SeedVR2.5 vs Topaz AI](https://www.patreon.com/posts/151588102)**: SECourses Upscaler Pro beats Topaz AI by far in side-by-side video tests, using specialized FlashVSR+ and SeedVR2.5 on local GPUs with as little as 8 GB VRAM. ([guide](https://furkangozukara.com/apps/secourses-upscaler-pro-tutorial-flashvsr-seedvr2-5-vs-topaz-ai/))
+
+## ❓ Questions and answers
+
+**How can I use GFPGAN without the command line?**
+
+Install [SECourses Upscaler Pro from Patreon](https://www.patreon.com/posts/150202809) and open its Face Restoration tab. GFPGAN v1.4 is selected by default.
+
+**Does GFPGAN work on videos?**
+
+Upscaler Pro applies face restoration to videos as well as to images.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 <p align="center">
   <img src="assets/gfpgan_logo.png" height=130>
 </p>
